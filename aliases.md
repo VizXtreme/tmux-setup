@@ -125,7 +125,6 @@
 |--------|------------------------|
 | editrc  | nano ~/.bashrc        |
 | reload  | source ~/.bashrc      |
-| sudo    | tsu                   |
 | gohome  | cd ~                  |
 | cdpics  | cd ~/storage/shared/Pictures |
 | cdvids  | cd ~/storage/shared/Movies  |
