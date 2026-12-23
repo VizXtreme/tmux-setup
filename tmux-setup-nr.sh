@@ -10,7 +10,7 @@ echo " "
 echo "[+] Moving files to home directory..."
 echo " "
 cd ~/tmux-setup
-mv -r .termux ~/ || { echo "[-] Failed to move files."; exit 1; }
+mv .termux ~/ || { echo "[-] Failed to move files."; exit 1; }
 echo "[✓] Files moved successfully."
 
 sleep 2
